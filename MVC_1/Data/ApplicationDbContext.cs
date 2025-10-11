@@ -14,16 +14,16 @@ namespace MVC_1.Data
             optionsBuilder.UseSqlServer("Server=.;Database=MVC_1;Trusted_Connection=True;TrustServerCertificate=True");
         }
 
-        protected override void OnModelCreating(ModelBuilder modelBuilder)
-        {
-            base.OnModelCreating(modelBuilder);
+        //protected override void OnModelCreating(ModelBuilder modelBuilder)
+        //{
+        //    base.OnModelCreating(modelBuilder);
 
-            modelBuilder.Entity<Category>().HasData(
-                new Category { Id = 1, Name = "Category 1" },
-                new Category { Id = 2, Name = "Category 2" },
-                new Category { Id = 3, Name = "Category 3" }
-                );
-        }
+        //    modelBuilder.Entity<Category>().HasData(
+        //        new Category { Id = 1, Name = "Category 1" },
+        //        new Category { Id = 2, Name = "Category 2" },
+        //        new Category { Id = 3, Name = "Category 3" }
+        //        );
+        //}
 
     }
 }

@@ -1,0 +1,21 @@
+﻿@model Category
+
+<h1>Edit Category</h1>
+
+<form method="post" action="/categories/update">
+    <input type="hidden" name="Id" value="@Model.Id" />
+
+    <div class="mb-3">
+        <label for="CategoryName" class="form-label">Category Name</label>
+        <input type="text" class="form-control" name="Name" id="CategoryName" value="@Model.Name" />
+        <span class="text-danger" asp-validation-for="Name"></span>
+    </div>
+
+    <div class="mb-3">
+        <label for="CategoryDescription" class="form-label">Category Description</label>
+        <input type="text" class="form-control" name="Description" id="CategoryDescription" value="@Model.Description" />
+        <span class="text-danger" asp-validation-for="Description"></span>
+    </div>
+
+    <button type="submit" class="btn btn-primary my-2">Update</button>
+</form>

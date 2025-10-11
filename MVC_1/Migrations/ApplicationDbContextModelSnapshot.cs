@@ -29,30 +29,19 @@ namespace MVC_1.Migrations
 
                     SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
 
+                    b.Property<string>("Description")
+                        .IsRequired()
+                        .HasMaxLength(60)
+                        .HasColumnType("nvarchar(60)");
+
                     b.Property<string>("Name")
                         .IsRequired()
-                        .HasColumnType("nvarchar(max)");
+                        .HasMaxLength(30)
+                        .HasColumnType("nvarchar(30)");
 
                     b.HasKey("Id");
 
                     b.ToTable("Categories");
-
-                    b.HasData(
-                        new
-                        {
-                            Id = 1,
-                            Name = "Category 1"
-                        },
-                        new
-                        {
-                            Id = 2,
-                            Name = "Category 2"
-                        },
-                        new
-                        {
-                            Id = 3,
-                            Name = "Category 3"
-                        });
                 });
 #pragma warning restore 612, 618
         }

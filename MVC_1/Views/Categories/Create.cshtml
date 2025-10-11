@@ -1,0 +1,16 @@
+﻿@model Category
+
+<h1>Create New Category</h1>
+<form method="post" action="/categories/store">
+  <div class="mb-3">
+    <label for="CategoryName" class="form-label">Category Name</label>
+        <input type="text" class="form-control" value="@Model.Name" name="name" id="CategoryName" placeholder="Please Enter Category Name...">
+        <span class="text-danger" asp-validation-for="Name"></span>
+  </div>
+    <div class="mb-3">
+        <label for="CategoryDescription" class="form-label">Category Description</label>
+        <input type="text" class="form-control" value="@Model.Description" name="description" id="CategoryDescription" placeholder="Please Enter Category Description...">
+        <span class="text-danger" asp-validation-for="Description"></span>
+    </div>
+    <button type="submit" class="btn btn-primary my-2">Submit</button>
+</form>
